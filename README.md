@@ -2,12 +2,6 @@
 
 Mobile-first flat-rate technician logbook prototype.
 
-## Run locally
-Open `index.html` in a browser, or run `python -m http.server 8000` in this directory and visit http://localhost:8000.
-
-## Publish on GitHub
-Create a repository named `baylog`, upload these files to its root, then enable GitHub Pages from Settings > Pages, deploying from the main branch root.
-
 ## Features
 - Editable repair orders and numbered labor lines
 - Customer pay, warranty and internal categories
